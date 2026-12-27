@@ -5,9 +5,9 @@
 </p>
 
 <p align="center">
-  <a href="https://portfolio.mwien.com"><img src="https://img.shields.io/badge/Portfolio-portfolio.mwien.com-111?style=for-the-badge" alt="Portfolio"></a>
-  <a href="https://linkedin.com/in/mueen-aly-913221241"><img src="https://img.shields.io/badge/LinkedIn-Mueen%20Aly-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="mailto:hello@mwien.com"><img src="https://img.shields.io/badge/Email-hello%40mwien.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="https://portfolio.mwien.com"><img src="assets/badges/portfolio.svg" alt="Portfolio"></a>
+  <a href="https://linkedin.com/in/mueen-aly-913221241"><img src="assets/badges/linkedin.svg" alt="LinkedIn"></a>
+  <a href="mailto:hello@mwien.com"><img src="assets/badges/email.svg" alt="Email"></a>
 </p>
 
 ---
@@ -46,50 +46,57 @@ Most of that client work lives in private repositories. The projects below are t
 ## Tech I work with
 
 **Mobile** &nbsp;
-<img src="https://img.shields.io/badge/Flutter-02569B?logo=flutter&logoColor=white" alt="Flutter">
-<img src="https://img.shields.io/badge/Dart-0175C2?logo=dart&logoColor=white" alt="Dart">
-<img src="https://img.shields.io/badge/Swift-F05138?logo=swift&logoColor=white" alt="Swift">
-<img src="https://img.shields.io/badge/SwiftUI-0D96F6?logo=swift&logoColor=white" alt="SwiftUI">
-<img src="https://img.shields.io/badge/Kotlin-7F52FF?logo=kotlin&logoColor=white" alt="Kotlin">
-<img src="https://img.shields.io/badge/React%20Native-20232A?logo=react&logoColor=61DAFB" alt="React Native">
+<img src="assets/badges/flutter.svg" alt="Flutter">
+<img src="assets/badges/dart.svg" alt="Dart">
+<img src="assets/badges/swift.svg" alt="Swift">
+<img src="assets/badges/swiftui.svg" alt="SwiftUI">
+<img src="assets/badges/kotlin.svg" alt="Kotlin">
+<img src="assets/badges/react-native.svg" alt="React Native">
 
 **State** &nbsp;
-<img src="https://img.shields.io/badge/Riverpod-0E5CA8" alt="Riverpod">
-<img src="https://img.shields.io/badge/BLoC-0B4F8A" alt="BLoC">
-<img src="https://img.shields.io/badge/Provider-4A90E2" alt="Provider">
-<img src="https://img.shields.io/badge/GetX-8A2BE2" alt="GetX">
+<img src="assets/badges/riverpod.svg" alt="Riverpod">
+<img src="assets/badges/bloc.svg" alt="BLoC">
+<img src="assets/badges/provider.svg" alt="Provider">
+<img src="assets/badges/getx.svg" alt="GetX">
 
 **iOS & device** &nbsp;
-<img src="https://img.shields.io/badge/ARKit-000000?logo=apple&logoColor=white" alt="ARKit">
-<img src="https://img.shields.io/badge/LiDAR-333333" alt="LiDAR">
-<img src="https://img.shields.io/badge/Metal-555555?logo=apple&logoColor=white" alt="Metal">
-<img src="https://img.shields.io/badge/MediaPipe-0097A7?logo=google&logoColor=white" alt="MediaPipe">
-<img src="https://img.shields.io/badge/ML%20Kit-4285F4?logo=google&logoColor=white" alt="ML Kit">
+<img src="assets/badges/arkit.svg" alt="ARKit">
+<img src="assets/badges/lidar.svg" alt="LiDAR">
+<img src="assets/badges/metal.svg" alt="Metal">
+<img src="assets/badges/mediapipe.svg" alt="MediaPipe">
+<img src="assets/badges/mlkit.svg" alt="ML Kit">
 
 **Backend** &nbsp;
-<img src="https://img.shields.io/badge/Firebase-FFCA28?logo=firebase&logoColor=black" alt="Firebase">
-<img src="https://img.shields.io/badge/Node.js-339933?logo=nodedotjs&logoColor=white" alt="Node.js">
-<img src="https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white" alt="FastAPI">
-<img src="https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white" alt="PostgreSQL">
-<img src="https://img.shields.io/badge/GraphQL-E10098?logo=graphql&logoColor=white" alt="GraphQL">
-<img src="https://img.shields.io/badge/AWS-232F3E?logo=amazonwebservices&logoColor=white" alt="AWS">
+<img src="assets/badges/firebase.svg" alt="Firebase">
+<img src="assets/badges/nodejs.svg" alt="Node.js">
+<img src="assets/badges/fastapi.svg" alt="FastAPI">
+<img src="assets/badges/postgresql.svg" alt="PostgreSQL">
+<img src="assets/badges/graphql.svg" alt="GraphQL">
+<img src="assets/badges/aws.svg" alt="AWS">
 
 **Web** &nbsp;
-<img src="https://img.shields.io/badge/Next.js-000000?logo=nextdotjs&logoColor=white" alt="Next.js">
-<img src="https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB" alt="React">
-<img src="https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white" alt="TypeScript">
+<img src="assets/badges/nextjs.svg" alt="Next.js">
+<img src="assets/badges/react.svg" alt="React">
+<img src="assets/badges/typescript.svg" alt="TypeScript">
 
 **Shipping** &nbsp;
-<img src="https://img.shields.io/badge/App%20Store-0D96F6?logo=appstore&logoColor=white" alt="App Store">
-<img src="https://img.shields.io/badge/Google%20Play-414141?logo=googleplay&logoColor=white" alt="Google Play">
-<img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?logo=githubactions&logoColor=white" alt="GitHub Actions">
-<img src="https://img.shields.io/badge/Fastlane-00F200?logo=fastlane&logoColor=black" alt="Fastlane">
-<img src="https://img.shields.io/badge/Stripe-635BFF?logo=stripe&logoColor=white" alt="Stripe">
+<img src="assets/badges/app-store.svg" alt="App Store">
+<img src="assets/badges/google-play.svg" alt="Google Play">
+<img src="assets/badges/github-actions.svg" alt="GitHub Actions">
+<img src="assets/badges/fastlane.svg" alt="Fastlane">
+<img src="assets/badges/stripe.svg" alt="Stripe">
 
 ## Education
 
 **BS Computer Science**, COMSATS University Islamabad (Abbottabad Campus), 2022–2026
 
 ---
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Moinvyrn/Moinvyrn/output/github-contribution-grid-snake-dark.svg">
+    <img alt="Contribution graph animation" src="https://raw.githubusercontent.com/Moinvyrn/Moinvyrn/output/github-contribution-grid-snake.svg">
+  </picture>
+</p>
 
 <p align="center"><i>Open to freelance and remote mobile roles — <a href="mailto:hello@mwien.com">hello@mwien.com</a></i></p>
