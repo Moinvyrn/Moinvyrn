@@ -41,7 +41,6 @@ Most of that client work lives in private repositories. The projects below are t
 | [flutter_mediapipe](https://github.com/Moinvyrn/flutter_mediapipe) | On-device hand landmark detection (21 joints) through a Kotlin MediaPipe bridge |
 | [ipa_testing](https://github.com/Moinvyrn/ipa_testing) | GitHub Actions workflow that builds a Flutter iOS app on a cloud Mac without opening Xcode |
 | [gym_mate](https://github.com/Moinvyrn/gym_mate) · [gym_mate_admin](https://github.com/Moinvyrn/gym_mate_admin) | Gym member app and its admin app, on Firebase |
-| [Chat-App](https://github.com/Moinvyrn/Chat-App) | Real-time messaging app |
 | [weather_app](https://github.com/Moinvyrn/weather_app) | Weather by GPS location from OpenWeatherMap |
 
 ## Tech I work with
